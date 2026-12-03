@@ -1,7 +1,3 @@
-#!/usr/bin/env python3
-"""All-in-one Controller kwa Termux: TV, PC, Gari, Drone, IoT.
-Endesha:  python controller.py   -> fungua http://localhost:5000 kwenye browser ya simu
-"""
 import socket
 import subprocess
 import urllib.request
